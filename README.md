@@ -1,220 +1,169 @@
- <div align="center">
+# Alvanosh Jojo
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101820,50:142C32,100:101820&height=180&section=header&text=ALVANOSH%20JOJO&fontSize=48&fontColor=EAFBF3&fontAlignY=42&desc=CYBERSECURITY%20%2F%20RESEARCH%20%2F%20ENGINEERING&descSize=13&descAlignY=65&descColor=64E6B1" width="100%" />
+### Aspiring Cybersecurity & DevOps Engineer | Security Engineering | Automation
 
-<br/>
-
-**Cybersecurity Enthusiast · Security Tool Developer · BCA Student**
-
-*Understanding systems. Investigating weaknesses. Engineering better defenses.*
-
-<br/>
-
-<a href="https://alvanosh.info"><img src="https://img.shields.io/badge/PORTFOLIO-alvanosh.info-64E6B1?style=flat-square&labelColor=101820" /></a>
-<a href="https://github.com/Alvanosh"><img src="https://img.shields.io/badge/GITHUB-Alvanosh-FFFFFF?style=flat-square&logo=github&logoColor=white&labelColor=101820" /></a>
-<a href="mailto:alvanoshjojo9@gmail.com"><img src="https://img.shields.io/badge/CONTACT-EMAIL-8BE9FD?style=flat-square&logo=gmail&logoColor=white&labelColor=101820" /></a>
-
-</div>
+\<p align="left">
+&#x20; \<a href="[https://alvanosh.info](https://alvanosh.info)">
+&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-64E6B1?style=flat-square&logo=googlechrome&logoColor=white&labelColor=161B22](https://img.shields.io/badge/Portfolio-Visit%20Website-64E6B1?style=flat-square\&logo=googlechrome\&logoColor=white\&labelColor=161B22)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/Alvanosh](https://github.com/Alvanosh)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Alvanosh-FFFFFF?style=flat-square&logo=github&logoColor=white&labelColor=161B22](https://img.shields.io/badge/GitHub-Alvanosh-FFFFFF?style=flat-square\&logo=github\&logoColor=white\&labelColor=161B22)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:alvanoshjojo9\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-8BE9FD?style=flat-square&logo=gmail&logoColor=white&labelColor=161B22](https://img.shields.io/badge/Email-Contact-8BE9FD?style=flat-square\&logo=gmail\&logoColor=white\&labelColor=161B22)" />
+&#x20; \</a>
+\</p>
 
 ---
 
-## ABOUT
+## PROFILE
 
-I'm **Alvanosh Jojo**, a cybersecurity enthusiast and BCA student from Kerala, India, interested in the engineering behind secure systems.
+I'm a BCA student based in Kerala, India, building my foundation in cybersecurity, Linux systems, infrastructure automation, and secure engineering.
 
-My work revolves around exploring vulnerabilities, developing cybersecurity tools, experimenting with security automation, and understanding how digital systems can be attacked and defended.
+My interests lie at the intersection of **offensive security and infrastructure engineering** — understanding how systems operate, identifying weaknesses, automating operational workflows, and developing practical security solutions.
 
-Rather than limiting myself to theory, I focus on practical experimentation, independent projects, CTF challenges, and security research.
+I believe in learning by building. My approach involves hands-on projects, technical experimentation, independent research, and continuously improving my understanding of real-world engineering environments.
 
-**My primary areas of interest:**
+**Current direction:** DevOps → Cloud Security → DevSecOps.
 
-- Offensive Security & Penetration Testing
-- Red Team Operations & Vulnerability Assessment
-- Digital Forensics & Reverse Engineering
-- Network Security & Threat Intelligence
-- Security Automation & Tool Development
-- IoT Security & Defensive Engineering
+---
+
+## ENGINEERING FOCUS
+
+| Domain               | Areas of Interest                                   |
+| -------------------- | --------------------------------------------------- |
+| Cybersecurity        | VAPT, Web Security, Security Assessment             |
+| DevOps               | Linux Administration, Bash Automation, Monitoring   |
+| Cloud Security       | AWS, IAM, Cloud Infrastructure Security             |
+| Security Engineering | Security Tool Development, Vulnerability Research   |
+| Infrastructure       | Networking, System Administration, Containerization |
 
 ---
 
 ## SELECTED PROJECTS
 
-A selection of projects, experiments, and technical initiatives.
+Projects and engineering experiments focused on practical problem-solving.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### 01. SCOPEZERO
 
-### KORATTYSEC-ALUGUARD
+**Attack Surface Intelligence & Security Assessment**
 
-A cybersecurity-focused project exploring practical digital defense and security engineering.
+A security-focused project exploring automated reconnaissance, attack surface discovery, vulnerability intelligence, and security assessment workflows.
 
-**Focus:** Security Engineering
+`Python` `Nmap` `Nuclei` `Katana` `Security Automation`
 
-<a href="https://github.com/Alvanosh/KORATTYSEC-ALUGUARD">VIEW REPOSITORY →</a>
+### 02. DevOps Server Management Toolkit
 
-</td>
-<td width="50%" valign="top">
+**Linux System Administration & Automation**
 
-### CYPHRA
+A Bash-based, menu-driven toolkit designed to simplify server administration and system monitoring.
 
-A Python-based steganography project exploring hidden-data communication and file manipulation.
+Key areas:
 
-**Focus:** Python / Steganography
+- System information and resource monitoring
+- CPU and memory utilization
+- Disk usage monitoring
+- Running process inspection
+- Network connectivity checks
+- User information management
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+`Bash` `Linux` `Shell Scripting` `System Administration`
 
-### PyRecon
+### 03. CYPHRA
 
-A reconnaissance toolkit concept focused on automating information gathering and security research.
+**Steganography & Information Security**
 
-**Focus:** OSINT / Python
+A Python project exploring information hiding, steganographic techniques, and secure data handling.
 
-</td>
-<td width="50%" valign="top">
+`Python` `Steganography` `Information Security`
 
-### CATACLYSM CTF
+### 04. KORATTYSEC-ALUGUARD
 
-Cybersecurity competition and challenge development involving multiple security domains.
+**Security Engineering Project**
 
-**Focus:** CTF / Security Research
+A practical security initiative focused on exploring digital security, defensive engineering, and applied cybersecurity concepts.
 
-</td>
-</tr>
-</table>
+`Cybersecurity` `Security Engineering`
 
 ---
 
-## TECHNICAL EXPERTISE
+## TECHNICAL STACK
 
-<table>
-<tr>
-<td width="33%" valign="top">
+### Programming & Scripting
 
-**01 / PROGRAMMING**
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,bash,c](https://skillicons.dev/icons?i=python,bash,c)" />
+\</p>
 
-- Python
-- C
-- Bash
+### Systems & Infrastructure
 
-</td>
-<td width="33%" valign="top">
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=linux,kali,docker,git,github](https://skillicons.dev/icons?i=linux,kali,docker,git,github)" />
+\</p>
 
-**02 / SECURITY**
+### Monitoring & Security Tools
 
-- Penetration Testing
-- Web Security
-- OSINT
-- Digital Forensics
-- Cryptography
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square\&logo=prometheus\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white](https://img.shields.io/badge/Grafana-F46800?style=flat-square\&logo=grafana\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Nmap-00599C?style=flat-square](https://img.shields.io/badge/Nmap-00599C?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white](https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square\&logo=burpsuite\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square\&logo=wireshark\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Nuclei-222222?style=flat-square](https://img.shields.io/badge/Nuclei-222222?style=flat-square)" />
+\</p>
 
-</td>
-<td width="33%" valign="top">
+---
 
-**03 / ENVIRONMENTS**
+## CURRENTLY LEARNING
 
-- Kali Linux
-- Linux
-- Windows
-- VirtualBox
-- Docker
-
-</td>
-</tr>
-</table>
-
-### TECHNOLOGIES & TOOLS
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,c,bash,linux,kali,docker,git,github" />
-</p>
-
-<p>
-<img src="https://img.shields.io/badge/Nmap-00599C?style=flat-square" />
-<img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square" />
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square" />
-<img src="https://img.shields.io/badge/Gobuster-333333?style=flat-square" />
-<img src="https://img.shields.io/badge/Metasploit-2596CD?style=flat-square" />
-<img src="https://img.shields.io/badge/Hashcat-222222?style=flat-square" />
-</p>
+| Technology           | Learning Objectives                                            |
+| -------------------- | -------------------------------------------------------------- |
+| Bash                 | Advanced scripting, automation and system administration       |
+| Docker               | Containerization and deployment workflows                      |
+| AWS                  | Cloud infrastructure, IAM and security fundamentals            |
+| Prometheus & Grafana | Infrastructure monitoring and observability                    |
+| DevOps               | CI/CD, infrastructure management and automation                |
+| DevSecOps            | Integrating security into development and deployment pipelines |
 
 ---
 
 ## RESEARCH & COMMUNITY
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**Cybersecurity Research**
 
-### SECURITY RESEARCH
+Exploring cybersecurity risks in Kerala's Digital Blue Economy, focusing on digital dependencies, attack surface exposure, and potential impacts on coastal livelihoods.
 
-**Kerala's Digital Blue Economy**
+**OXCODE — Cybersecurity Community**
 
-Researching cybersecurity exposure, digital dependencies, and potential security risks across Kerala's digital Blue Economy platforms.
-
-</td>
-<td width="50%" valign="top">
-
-### OXCODE
-
-**Computer Science Club**
-
-Contributing to cybersecurity community activities, technical events, CTF development, and collaborative learning initiatives.
-
-</td>
-</tr>
-</table>
+Contributing to technical initiatives, cybersecurity activities, CTF development, and collaborative learning.
 
 ---
 
-## CURRENTLY EXPLORING
+## GITHUB STATISTICS
 
-| Area | Direction |
-|:---|:---|
-| Offensive Security | Advanced penetration testing and Red Team methodologies |
-| Digital Forensics | Advanced forensic investigation and reverse engineering |
-| Threat Intelligence | Threat analysis and network hardening |
-| Security Engineering | Developing practical security tools |
-| IoT Security | Real-time security and defensive systems |
+\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Alvanosh&show_icons=true&hide_border=true&bg_color=0D1117&title_color=64E6B1&text_color=C9D1D9&icon_color=64E6B1&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Alvanosh\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=64E6B1\&text_color=C9D1D9\&icon_color=64E6B1\&rank_icon=github)" />   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Alvanosh&layout=compact&hide_border=true&bg_color=0D1117&title_color=64E6B1&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=Alvanosh\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=64E6B1\&text_color=C9D1D9)" /> \</p>
+
+\<p align="center">   \<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=Alvanosh&bg_color=0D1117&color=64E6B1&line=64E6B1&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Alvanosh\&bg_color=0D1117\&color=64E6B1\&line=64E6B1\&point=FFFFFF\&area=true\&hide_border=true)" /> \</p>
 
 ---
 
-## GITHUB ACTIVITY
+## CONNECT
 
-<div align="center">
+I'm always interested in connecting with engineers, security researchers, open-source contributors, and people working on interesting technical problems.
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Alvanosh&bg_color=0d1117&color=64e6b1&line=64e6b1&point=ffffff&area=true&hide_border=true" />
-
-<br/><br/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Alvanosh&show_icons=true&hide_border=true&bg_color=0d1117&title_color=64e6b1&text_color=c9d1d9&icon_color=64e6b1" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alvanosh&layout=compact&hide_border=true&bg_color=0d1117&title_color=64e6b1&text_color=c9d1d9" />
-
-</div>
+\<p align="left">
+&#x20; \<a href="[https://alvanosh.info](https://alvanosh.info)">Portfolio\</a> \&nbsp;·\&nbsp;
+&#x20; \<a href="[https://github.com/Alvanosh](https://github.com/Alvanosh)">GitHub\</a> \&nbsp;·\&nbsp;
+&#x20; \<a href="[https://instagram.com/alvanosh_jojo](https://instagram.com/alvanosh_jojo)">Instagram\</a> \&nbsp;·\&nbsp;
+&#x20; \<a href="mailto\:alvanoshjojo9\@gmail.com">Email\</a>
+\</p>
 
 ---
 
-## LET'S CONNECT
+\<p align="center">
+&#x20; \<i>Build systems. Understand security. Automate intelligently.\</i>
+\</p>
 
-I'm interested in connecting with security researchers, developers, CTF players, and people building meaningful open-source projects.
-
-<div align="center">
-
-<a href="https://alvanosh.info">PORTFOLIO</a> ·
-<a href="https://github.com/Alvanosh">GITHUB</a> ·
-<a href="https://instagram.com/alvanosh_jojo">INSTAGRAM</a> ·
-<a href="mailto:alvanoshjojo9@gmail.com">EMAIL</a>
-
-<br/><br/>
-
-**ALVANOSH JOJO**
-
-*Security is not just about finding weaknesses. It's about understanding systems.*
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:101820,100:142C32&height=70&section=footer" width="100%" />
-
-</div>
+\<p align="center">
+&#x20; \<sub>Continuously learning. Consistently building.\</sub>
+\</p>
