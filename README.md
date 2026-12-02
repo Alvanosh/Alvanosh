@@ -175,27 +175,6 @@ Researching cybersecurity risks in Kerala's Digital Blue Economy, investigating 
 Contributing to technical activities, CTF development, cybersecurity initiatives, and collaborative learning.
 
 
----
-
-## 07. GITHUB ANALYTICS
-
-<div align="center">
-
-<!-- Profile overview -->
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Alvanosh&theme=github_dark" alt="GitHub Profile Summary" />
-
-<br/><br/>
-
-<!-- Statistics -->
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Alvanosh&theme=github_dark" alt="GitHub Statistics" />
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Alvanosh&theme=github_dark" alt="Most Used Languages" />
-
-</div>
-
----
-
-
 ## 08. LET'S CONNECT
 
 <div align="center">
